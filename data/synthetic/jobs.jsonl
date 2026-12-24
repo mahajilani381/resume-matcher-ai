@@ -1,0 +1,60 @@
+{"created_at": "2026-03-20T05:25:14+00:00", "job_id": "J001", "preferred_skills": ["HTML", "JavaScript"], "required_skills": ["Git", "CSS", "Excel", "SQL"], "title": "Graduate Trainee"}
+{"created_at": "2026-04-24T00:06:33+00:00", "job_id": "J002", "preferred_skills": ["MATLAB", "FastAPI"], "required_skills": ["React", "C++", "Machine Learning", "Excel"], "title": "Python Developer"}
+{"created_at": "2026-06-15T01:46:56+00:00", "job_id": "J003", "preferred_skills": ["CSS", "Git"], "required_skills": ["SQL", "C++", "Excel", "MATLAB"], "title": "Data Analyst"}
+{"created_at": "2026-03-04T16:39:38+00:00", "job_id": "J004", "preferred_skills": ["Docker", "Machine Learning"], "required_skills": ["Git", "Node.js", "CSS", "HTML"], "title": "Backend Developer"}
+{"created_at": "2026-06-03T01:45:40+00:00", "job_id": "J005", "preferred_skills": ["Data Analysis", "MATLAB"], "required_skills": ["FastAPI", "Docker", "JavaScript"], "title": "Frontend Developer"}
+{"created_at": "2026-01-04T03:52:35+00:00", "job_id": "J006", "preferred_skills": ["CSS", "Docker"], "required_skills": ["Data Analysis", "Python", "HTML", "SQL"], "title": "Data Analyst"}
+{"created_at": "2026-02-09T06:52:16+00:00", "job_id": "J007", "preferred_skills": ["Python", "Git"], "required_skills": ["Excel", "CSS"], "title": "Machine Learning Engineer"}
+{"created_at": "2026-02-18T14:53:55+00:00", "job_id": "J008", "preferred_skills": ["HTML", "FastAPI"], "required_skills": ["React", "JavaScript", "CSS", "SQL"], "title": "Data Analyst"}
+{"created_at": "2026-05-02T11:31:38+00:00", "job_id": "J009", "preferred_skills": ["Python", "Excel"], "required_skills": ["MATLAB", "CSS", "JavaScript"], "title": "Backend Developer"}
+{"created_at": "2026-05-17T15:28:14+00:00", "job_id": "J010", "preferred_skills": ["CSS", "SQL"], "required_skills": ["C++", "Data Analysis", "Node.js", "Git"], "title": "Data Analyst"}
+{"created_at": "2026-04-26T06:44:49+00:00", "job_id": "J011", "preferred_skills": ["SQL", "JavaScript"], "required_skills": ["Node.js", "Excel"], "title": "Software Engineer"}
+{"created_at": "2026-06-17T01:28:34+00:00", "job_id": "J012", "preferred_skills": ["Git", "JavaScript"], "required_skills": ["MATLAB", "Excel", "Python", "Data Analysis"], "title": "Junior AI Engineer"}
+{"created_at": "2026-05-22T21:36:15+00:00", "job_id": "J013", "preferred_skills": ["MATLAB", "React"], "required_skills": ["JavaScript", "Excel", "SQL", "Node.js"], "title": "Data Analyst"}
+{"created_at": "2026-03-16T07:36:33+00:00", "job_id": "J014", "preferred_skills": ["React", "JavaScript"], "required_skills": ["Machine Learning", "CSS"], "title": "Machine Learning Engineer"}
+{"created_at": "2026-04-29T12:17:37+00:00", "job_id": "J015", "preferred_skills": ["HTML", "Python"], "required_skills": ["MATLAB", "JavaScript", "SQL", "FastAPI"], "title": "Machine Learning Engineer"}
+{"created_at": "2026-06-28T15:01:02+00:00", "job_id": "J016", "preferred_skills": ["HTML", "JavaScript"], "required_skills": ["Machine Learning", "C++", "Node.js"], "title": "Junior AI Engineer"}
+{"created_at": "2026-05-27T02:39:03+00:00", "job_id": "J017", "preferred_skills": ["JavaScript", "React"], "required_skills": ["MATLAB", "Excel", "Node.js", "SQL"], "title": "Data Analyst"}
+{"created_at": "2026-02-18T02:46:05+00:00", "job_id": "J018", "preferred_skills": ["Excel", "JavaScript"], "required_skills": ["C++", "Git", "Machine Learning", "HTML"], "title": "Backend Developer"}
+{"created_at": "2026-02-25T07:49:37+00:00", "job_id": "J019", "preferred_skills": ["HTML", "CSS"], "required_skills": ["SQL", "Node.js", "FastAPI", "Docker"], "title": "Python Developer"}
+{"created_at": "2026-02-06T15:09:23+00:00", "job_id": "J020", "preferred_skills": ["Data Analysis", "C++"], "required_skills": ["CSS", "React", "Node.js", "FastAPI"], "title": "Junior AI Engineer"}
+{"created_at": "2026-03-16T22:21:25+00:00", "job_id": "J021", "preferred_skills": ["React", "FastAPI"], "required_skills": ["MATLAB", "Python", "Data Analysis"], "title": "Data Analyst"}
+{"created_at": "2026-04-13T13:59:36+00:00", "job_id": "J022", "preferred_skills": ["C++", "SQL"], "required_skills": ["Excel", "MATLAB"], "title": "Python Developer"}
+{"created_at": "2026-03-23T17:21:58+00:00", "job_id": "J023", "preferred_skills": ["FastAPI", "C++"], "required_skills": ["CSS", "Machine Learning", "JavaScript"], "title": "Frontend Developer"}
+{"created_at": "2026-04-25T01:18:44+00:00", "job_id": "J024", "preferred_skills": ["SQL", "Python"], "required_skills": ["MATLAB", "JavaScript", "Data Analysis", "Excel"], "title": "Data Analyst"}
+{"created_at": "2026-06-03T06:21:28+00:00", "job_id": "J025", "preferred_skills": ["Python", "CSS"], "required_skills": ["React", "Node.js"], "title": "Junior AI Engineer"}
+{"created_at": "2026-05-17T06:40:28+00:00", "job_id": "J026", "preferred_skills": ["Excel", "CSS"], "required_skills": ["React", "MATLAB", "C++", "FastAPI"], "title": "Junior AI Engineer"}
+{"created_at": "2026-01-30T15:32:32+00:00", "job_id": "J027", "preferred_skills": ["Docker", "C++"], "required_skills": ["MATLAB", "FastAPI"], "title": "Backend Developer"}
+{"created_at": "2026-06-06T21:49:58+00:00", "job_id": "J028", "preferred_skills": ["MATLAB", "Machine Learning"], "required_skills": ["React", "SQL"], "title": "Machine Learning Engineer"}
+{"created_at": "2026-03-02T05:29:40+00:00", "job_id": "J029", "preferred_skills": ["CSS", "SQL"], "required_skills": ["Machine Learning", "Git", "Docker", "MATLAB"], "title": "Junior AI Engineer"}
+{"created_at": "2026-01-23T12:32:11+00:00", "job_id": "J030", "preferred_skills": ["JavaScript", "FastAPI"], "required_skills": ["HTML", "Node.js", "Python", "CSS"], "title": "Electrical Engineer"}
+{"created_at": "2026-01-24T04:38:41+00:00", "job_id": "J031", "preferred_skills": ["CSS", "Node.js"], "required_skills": ["Docker", "Python", "React", "MATLAB"], "title": "Python Developer"}
+{"created_at": "2026-04-12T13:22:53+00:00", "job_id": "J032", "preferred_skills": ["Docker", "Excel"], "required_skills": ["JavaScript", "C++", "Python", "CSS"], "title": "Graduate Trainee"}
+{"created_at": "2026-05-30T19:07:32+00:00", "job_id": "J033", "preferred_skills": ["Excel", "SQL"], "required_skills": ["React", "JavaScript", "Machine Learning", "HTML"], "title": "Python Developer"}
+{"created_at": "2026-02-21T01:26:03+00:00", "job_id": "J034", "preferred_skills": ["MATLAB", "SQL"], "required_skills": ["Data Analysis", "Git", "React"], "title": "Full Stack Developer"}
+{"created_at": "2026-04-08T00:21:04+00:00", "job_id": "J035", "preferred_skills": ["Git", "Python"], "required_skills": ["SQL", "Excel", "HTML", "FastAPI"], "title": "Full Stack Developer"}
+{"created_at": "2026-06-23T15:35:34+00:00", "job_id": "J036", "preferred_skills": ["Git", "SQL"], "required_skills": ["Machine Learning", "JavaScript"], "title": "Full Stack Developer"}
+{"created_at": "2026-01-09T13:13:53+00:00", "job_id": "J037", "preferred_skills": ["MATLAB", "Python"], "required_skills": ["C++", "SQL", "Node.js", "CSS"], "title": "Python Developer"}
+{"created_at": "2026-06-28T16:33:59+00:00", "job_id": "J038", "preferred_skills": ["Git", "FastAPI"], "required_skills": ["Python", "Excel"], "title": "Machine Learning Engineer"}
+{"created_at": "2026-06-05T22:47:21+00:00", "job_id": "J039", "preferred_skills": ["Python", "FastAPI"], "required_skills": ["CSS", "HTML"], "title": "Junior AI Engineer"}
+{"created_at": "2026-03-04T03:00:20+00:00", "job_id": "J040", "preferred_skills": ["FastAPI", "HTML"], "required_skills": ["Machine Learning", "Node.js"], "title": "Backend Developer"}
+{"created_at": "2026-05-11T17:55:30+00:00", "job_id": "J041", "preferred_skills": ["SQL", "MATLAB"], "required_skills": ["Docker", "Machine Learning"], "title": "Python Developer"}
+{"created_at": "2026-03-19T20:26:42+00:00", "job_id": "J042", "preferred_skills": ["Docker", "Python"], "required_skills": ["Node.js", "Data Analysis"], "title": "Data Analyst"}
+{"created_at": "2026-01-17T18:35:08+00:00", "job_id": "J043", "preferred_skills": ["Machine Learning", "Git"], "required_skills": ["HTML", "React", "Data Analysis"], "title": "Graduate Trainee"}
+{"created_at": "2026-06-02T08:04:07+00:00", "job_id": "J044", "preferred_skills": ["Excel", "Data Analysis"], "required_skills": ["Python", "Machine Learning", "Node.js"], "title": "Backend Developer"}
+{"created_at": "2026-05-31T00:38:19+00:00", "job_id": "J045", "preferred_skills": ["HTML", "C++"], "required_skills": ["Docker", "Node.js", "Excel", "Machine Learning"], "title": "Software Engineer"}
+{"created_at": "2026-03-21T14:54:24+00:00", "job_id": "J046", "preferred_skills": ["JavaScript", "Python"], "required_skills": ["CSS", "FastAPI", "Data Analysis", "Node.js"], "title": "Python Developer"}
+{"created_at": "2026-06-20T08:02:30+00:00", "job_id": "J047", "preferred_skills": ["Data Analysis", "HTML"], "required_skills": ["FastAPI", "Machine Learning"], "title": "Python Developer"}
+{"created_at": "2026-01-21T04:26:15+00:00", "job_id": "J048", "preferred_skills": ["Excel", "Machine Learning"], "required_skills": ["Python", "Data Analysis", "MATLAB"], "title": "Software Engineer"}
+{"created_at": "2026-01-19T01:32:08+00:00", "job_id": "J049", "preferred_skills": ["React", "FastAPI"], "required_skills": ["Node.js", "Git", "Excel", "Python"], "title": "Python Developer"}
+{"created_at": "2026-05-17T02:10:59+00:00", "job_id": "J050", "preferred_skills": ["FastAPI", "Git"], "required_skills": ["CSS", "HTML"], "title": "Frontend Developer"}
+{"created_at": "2026-01-26T22:13:10+00:00", "job_id": "J051", "preferred_skills": ["JavaScript", "MATLAB"], "required_skills": ["C++", "SQL", "Docker"], "title": "Junior AI Engineer"}
+{"created_at": "2026-05-09T15:12:44+00:00", "job_id": "J052", "preferred_skills": ["Python", "Git"], "required_skills": ["Docker", "CSS"], "title": "Machine Learning Engineer"}
+{"created_at": "2026-05-17T01:37:04+00:00", "job_id": "J053", "preferred_skills": ["Git", "Excel"], "required_skills": ["React", "CSS"], "title": "Frontend Developer"}
+{"created_at": "2026-01-27T10:19:37+00:00", "job_id": "J054", "preferred_skills": ["SQL", "Machine Learning"], "required_skills": ["Excel", "React", "Node.js"], "title": "Full Stack Developer"}
+{"created_at": "2026-04-01T11:58:27+00:00", "job_id": "J055", "preferred_skills": ["React", "Docker"], "required_skills": ["JavaScript", "SQL"], "title": "Frontend Developer"}
+{"created_at": "2026-03-01T20:49:05+00:00", "job_id": "J056", "preferred_skills": ["React", "MATLAB"], "required_skills": ["SQL", "FastAPI", "Machine Learning"], "title": "Electrical Engineer"}
+{"created_at": "2026-03-01T01:44:40+00:00", "job_id": "J057", "preferred_skills": ["Node.js", "C++"], "required_skills": ["HTML", "SQL", "CSS"], "title": "Full Stack Developer"}
+{"created_at": "2026-01-18T17:04:58+00:00", "job_id": "J058", "preferred_skills": ["Git", "JavaScript"], "required_skills": ["Node.js", "HTML"], "title": "Software Engineer"}
+{"created_at": "2026-02-20T12:27:54+00:00", "job_id": "J059", "preferred_skills": ["HTML", "Machine Learning"], "required_skills": ["Git", "FastAPI", "Python"], "title": "Machine Learning Engineer"}
+{"created_at": "2026-05-26T06:17:53+00:00", "job_id": "J060", "preferred_skills": ["FastAPI", "Docker"], "required_skills": ["Git", "HTML"], "title": "Graduate Trainee"}
