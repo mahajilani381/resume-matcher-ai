@@ -1,0 +1,332 @@
+{
+  "benchmark_version": "golden_eval_v1",
+  "benchmark_sha256": "01d14e189cdace7233e1dad58117b81fa68fb3e986246716654ccab429dd0fba",
+  "benchmark_status": "provisional_synthetic",
+  "model_version": "hybrid-v1.0.0",
+  "ranking_configuration": {
+    "model_version": "hybrid-v1.0.0",
+    "weights": {
+      "mandatory_skill_coverage": 0.55,
+      "preferred_skill_coverage": 0.2,
+      "text_similarity_cosine": 0.15,
+      "experience_alignment": 0.1
+    },
+    "guardrail": {
+      "mandatory_coverage_threshold": 0.5,
+      "maximum_score": 55.0
+    },
+    "tfidf": {
+      "sublinear_tf": true,
+      "lowercase": true,
+      "ngram_range": [
+        1,
+        2
+      ]
+    }
+  },
+  "evaluation_pairs": 120,
+  "unique_jobs": 12,
+  "relevance_threshold": 2,
+  "aggregation": "macro_average_per_job",
+  "tie_breaker": "candidate_id_ascending",
+  "keyword_baseline": {
+    "overall": {
+      "precision_at_5": 0.9666666666666667,
+      "ndcg_at_10": 0.9682849764678313,
+      "recall_at_10": 1.0,
+      "mrr": 1.0,
+      "hard_negative_rate_at_10": 0.25,
+      "hard_negative_rate_at_5": 0.03333333333333333
+    },
+    "per_job": {
+      "GOLD-J1-1": {
+        "precision_at_5": 1.0,
+        "ndcg_at_10": 0.9404299731879809,
+        "recall_at_10": 1.0,
+        "mrr": 1.0,
+        "hard_negative_rate_at_10": 0.3,
+        "hard_negative_rate_at_5": 0.0
+      },
+      "GOLD-J1-2": {
+        "precision_at_5": 1.0,
+        "ndcg_at_10": 0.9969243528939843,
+        "recall_at_10": 1.0,
+        "mrr": 1.0,
+        "hard_negative_rate_at_10": 0.2,
+        "hard_negative_rate_at_5": 0.0
+      },
+      "GOLD-J1-3": {
+        "precision_at_5": 0.8,
+        "ndcg_at_10": 0.9545596489371221,
+        "recall_at_10": 1.0,
+        "mrr": 1.0,
+        "hard_negative_rate_at_10": 0.3,
+        "hard_negative_rate_at_5": 0.2
+      },
+      "GOLD-J2-1": {
+        "precision_at_5": 1.0,
+        "ndcg_at_10": 0.9944931780256883,
+        "recall_at_10": 1.0,
+        "mrr": 1.0,
+        "hard_negative_rate_at_10": 0.3,
+        "hard_negative_rate_at_5": 0.0
+      },
+      "GOLD-J2-2": {
+        "precision_at_5": 1.0,
+        "ndcg_at_10": 0.9969243528939843,
+        "recall_at_10": 1.0,
+        "mrr": 1.0,
+        "hard_negative_rate_at_10": 0.2,
+        "hard_negative_rate_at_5": 0.0
+      },
+      "GOLD-J2-3": {
+        "precision_at_5": 0.8,
+        "ndcg_at_10": 0.9888233956820911,
+        "recall_at_10": 1.0,
+        "mrr": 1.0,
+        "hard_negative_rate_at_10": 0.3,
+        "hard_negative_rate_at_5": 0.2
+      },
+      "GOLD-J3-1": {
+        "precision_at_5": 1.0,
+        "ndcg_at_10": 0.9501369629463952,
+        "recall_at_10": 1.0,
+        "mrr": 1.0,
+        "hard_negative_rate_at_10": 0.3,
+        "hard_negative_rate_at_5": 0.0
+      },
+      "GOLD-J3-2": {
+        "precision_at_5": 1.0,
+        "ndcg_at_10": 0.9393501859974658,
+        "recall_at_10": 1.0,
+        "mrr": 1.0,
+        "hard_negative_rate_at_10": 0.2,
+        "hard_negative_rate_at_5": 0.0
+      },
+      "GOLD-J3-3": {
+        "precision_at_5": 1.0,
+        "ndcg_at_10": 0.9619420520545792,
+        "recall_at_10": 1.0,
+        "mrr": 1.0,
+        "hard_negative_rate_at_10": 0.2,
+        "hard_negative_rate_at_5": 0.0
+      },
+      "GOLD-J4-1": {
+        "precision_at_5": 1.0,
+        "ndcg_at_10": 0.979137989847614,
+        "recall_at_10": 1.0,
+        "mrr": 1.0,
+        "hard_negative_rate_at_10": 0.3,
+        "hard_negative_rate_at_5": 0.0
+      },
+      "GOLD-J4-2": {
+        "precision_at_5": 1.0,
+        "ndcg_at_10": 0.9823960982016098,
+        "recall_at_10": 1.0,
+        "mrr": 1.0,
+        "hard_negative_rate_at_10": 0.2,
+        "hard_negative_rate_at_5": 0.0
+      },
+      "GOLD-J4-3": {
+        "precision_at_5": 1.0,
+        "ndcg_at_10": 0.9343015269454612,
+        "recall_at_10": 1.0,
+        "mrr": 1.0,
+        "hard_negative_rate_at_10": 0.2,
+        "hard_negative_rate_at_5": 0.0
+      }
+    },
+    "per_family": {
+      "AI/ML": {
+        "precision_at_5": 0.9333333333333333,
+        "ndcg_at_10": 0.9639713250063624,
+        "recall_at_10": 1.0,
+        "mrr": 1.0,
+        "hard_negative_rate_at_10": 0.26666666666666666,
+        "hard_negative_rate_at_5": 0.06666666666666667
+      },
+      "Backend": {
+        "precision_at_5": 0.9333333333333333,
+        "ndcg_at_10": 0.9934136422005879,
+        "recall_at_10": 1.0,
+        "mrr": 1.0,
+        "hard_negative_rate_at_10": 0.26666666666666666,
+        "hard_negative_rate_at_5": 0.06666666666666667
+      },
+      "Data": {
+        "precision_at_5": 1.0,
+        "ndcg_at_10": 0.9652785383315616,
+        "recall_at_10": 1.0,
+        "mrr": 1.0,
+        "hard_negative_rate_at_10": 0.23333333333333334,
+        "hard_negative_rate_at_5": 0.0
+      },
+      "Frontend": {
+        "precision_at_5": 1.0,
+        "ndcg_at_10": 0.9504764003328133,
+        "recall_at_10": 1.0,
+        "mrr": 1.0,
+        "hard_negative_rate_at_10": 0.23333333333333334,
+        "hard_negative_rate_at_5": 0.0
+      }
+    }
+  },
+  "hybrid_matcher": {
+    "overall": {
+      "precision_at_5": 0.9666666666666667,
+      "ndcg_at_10": 0.9953836943738482,
+      "recall_at_10": 1.0,
+      "mrr": 1.0,
+      "hard_negative_rate_at_10": 0.25,
+      "hard_negative_rate_at_5": 0.016666666666666666
+    },
+    "per_job": {
+      "GOLD-J1-1": {
+        "precision_at_5": 1.0,
+        "ndcg_at_10": 0.9944931780256883,
+        "recall_at_10": 1.0,
+        "mrr": 1.0,
+        "hard_negative_rate_at_10": 0.3,
+        "hard_negative_rate_at_5": 0.0
+      },
+      "GOLD-J1-2": {
+        "precision_at_5": 1.0,
+        "ndcg_at_10": 0.9969243528939843,
+        "recall_at_10": 1.0,
+        "mrr": 1.0,
+        "hard_negative_rate_at_10": 0.2,
+        "hard_negative_rate_at_5": 0.0
+      },
+      "GOLD-J1-3": {
+        "precision_at_5": 0.8,
+        "ndcg_at_10": 0.9971037810891332,
+        "recall_at_10": 1.0,
+        "mrr": 1.0,
+        "hard_negative_rate_at_10": 0.3,
+        "hard_negative_rate_at_5": 0.0
+      },
+      "GOLD-J2-1": {
+        "precision_at_5": 1.0,
+        "ndcg_at_10": 0.9944931780256883,
+        "recall_at_10": 1.0,
+        "mrr": 1.0,
+        "hard_negative_rate_at_10": 0.3,
+        "hard_negative_rate_at_5": 0.0
+      },
+      "GOLD-J2-2": {
+        "precision_at_5": 1.0,
+        "ndcg_at_10": 0.9969243528939843,
+        "recall_at_10": 1.0,
+        "mrr": 1.0,
+        "hard_negative_rate_at_10": 0.2,
+        "hard_negative_rate_at_5": 0.0
+      },
+      "GOLD-J2-3": {
+        "precision_at_5": 0.8,
+        "ndcg_at_10": 0.9914889170105303,
+        "recall_at_10": 1.0,
+        "mrr": 1.0,
+        "hard_negative_rate_at_10": 0.3,
+        "hard_negative_rate_at_5": 0.2
+      },
+      "GOLD-J3-1": {
+        "precision_at_5": 1.0,
+        "ndcg_at_10": 0.9944931780256883,
+        "recall_at_10": 1.0,
+        "mrr": 1.0,
+        "hard_negative_rate_at_10": 0.3,
+        "hard_negative_rate_at_5": 0.0
+      },
+      "GOLD-J3-2": {
+        "precision_at_5": 1.0,
+        "ndcg_at_10": 0.9969243528939843,
+        "recall_at_10": 1.0,
+        "mrr": 1.0,
+        "hard_negative_rate_at_10": 0.2,
+        "hard_negative_rate_at_5": 0.0
+      },
+      "GOLD-J3-3": {
+        "precision_at_5": 1.0,
+        "ndcg_at_10": 0.9939266470999395,
+        "recall_at_10": 1.0,
+        "mrr": 1.0,
+        "hard_negative_rate_at_10": 0.2,
+        "hard_negative_rate_at_5": 0.0
+      },
+      "GOLD-J4-1": {
+        "precision_at_5": 1.0,
+        "ndcg_at_10": 0.9944931780256883,
+        "recall_at_10": 1.0,
+        "mrr": 1.0,
+        "hard_negative_rate_at_10": 0.3,
+        "hard_negative_rate_at_5": 0.0
+      },
+      "GOLD-J4-2": {
+        "precision_at_5": 1.0,
+        "ndcg_at_10": 0.9969243528939843,
+        "recall_at_10": 1.0,
+        "mrr": 1.0,
+        "hard_negative_rate_at_10": 0.2,
+        "hard_negative_rate_at_5": 0.0
+      },
+      "GOLD-J4-3": {
+        "precision_at_5": 1.0,
+        "ndcg_at_10": 0.996414863607885,
+        "recall_at_10": 1.0,
+        "mrr": 1.0,
+        "hard_negative_rate_at_10": 0.2,
+        "hard_negative_rate_at_5": 0.0
+      }
+    },
+    "per_family": {
+      "AI/ML": {
+        "precision_at_5": 0.9333333333333333,
+        "ndcg_at_10": 0.9961737706696019,
+        "recall_at_10": 1.0,
+        "mrr": 1.0,
+        "hard_negative_rate_at_10": 0.26666666666666666,
+        "hard_negative_rate_at_5": 0.0
+      },
+      "Backend": {
+        "precision_at_5": 0.9333333333333333,
+        "ndcg_at_10": 0.9943021493100677,
+        "recall_at_10": 1.0,
+        "mrr": 1.0,
+        "hard_negative_rate_at_10": 0.26666666666666666,
+        "hard_negative_rate_at_5": 0.06666666666666667
+      },
+      "Data": {
+        "precision_at_5": 1.0,
+        "ndcg_at_10": 0.9959441315091858,
+        "recall_at_10": 1.0,
+        "mrr": 1.0,
+        "hard_negative_rate_at_10": 0.23333333333333334,
+        "hard_negative_rate_at_5": 0.0
+      },
+      "Frontend": {
+        "precision_at_5": 1.0,
+        "ndcg_at_10": 0.9951147260065374,
+        "recall_at_10": 1.0,
+        "mrr": 1.0,
+        "hard_negative_rate_at_10": 0.23333333333333334,
+        "hard_negative_rate_at_5": 0.0
+      }
+    }
+  },
+  "delta": {
+    "precision_at_5": 0.0,
+    "ndcg_at_10": 0.027098717906016923,
+    "recall_at_10": 0.0,
+    "mrr": 0.0,
+    "hard_negative_rate_at_10": 0.0,
+    "hard_negative_rate_at_5": -0.016666666666666666
+  },
+  "limitations": [
+    "Synthetic scenario-based relevance labels.",
+    "Independent human label review is outstanding.",
+    "Only ten candidates per job.",
+    "Recall@10 and hard-negative rate@10 cannot distinguish ranking quality in this pool.",
+    "TF-IDF measures lexical similarity.",
+    "Templated resumes may favor skill-based ranking."
+  ]
+}
