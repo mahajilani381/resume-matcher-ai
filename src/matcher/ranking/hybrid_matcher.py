@@ -10,6 +10,7 @@ from sklearn.feature_extraction.text import TfidfVectorizer
 from sklearn.metrics.pairwise import cosine_similarity
 
 from matcher.taxonomy.normalizer import extract_skills
+from matcher.ranking.text_similarity import TextSimilarityModel
 
 
 ROOT = Path(__file__).resolve().parents[3]
@@ -138,6 +139,8 @@ def hybrid_match(
     preferred_skills: list[str],
     candidate_years: float = 0,
     required_years: float = 0,
+    *,
+    text_model: TextSimilarityModel | None = None,
 ) -> dict:
     """Return an explainable hybrid match score."""
 
@@ -171,9 +174,13 @@ def hybrid_match(
         "preferred_skill_coverage": skill_coverage(
             candidate_skills, preferred
         ),
-        "text_similarity_cosine": calculate_text_similarity(
-            resume_text, job_description
-        ),
+       "text_similarity_cosine": (
+    text_model.similarity(resume_text, job_description)
+    if text_model is not None
+    else calculate_text_similarity(
+        resume_text, job_description
+    )
+),
         "experience_alignment": calculate_experience_alignment(
             candidate_years, required_years
         ),
@@ -223,5 +230,8 @@ def hybrid_match(
         "guardrail_adjustment": round(
             max(0.0, raw_score - final_score), 4
         ),
-        "model_version": config["model_version"],
-    }
+"model_version": (
+    "hybrid-v1.1.0"
+    if text_model is not None
+    else config["model_version"]
+),    }
