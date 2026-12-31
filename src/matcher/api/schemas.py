@@ -11,9 +11,15 @@ from pydantic import (
     model_validator,
 )
 
+from matcher.safety.guardrails import (
+    CareerAdvice,
+    validate_job_skills,
+)
+
 
 MAX_TEXT_BYTES = 50 * 1024
 MAX_SKILLS = 100
+
 
 SkillName = Annotated[
     str,
@@ -77,7 +83,17 @@ class MatchRequest(BaseModel):
                 "Combined skill count cannot exceed 100."
             )
 
+        self.required_skills = validate_job_skills(
+            self.required_skills
+        )
+
+        self.preferred_skills = validate_job_skills(
+            self.preferred_skills
+        )
+
         return self
+
+
 class MatchResponse(BaseModel):
     score: float = Field(ge=0, le=100)
     matched_required: list[str]
@@ -85,6 +101,8 @@ class MatchResponse(BaseModel):
     model_version: str
     latency_ms: float = Field(ge=0)
     request_id: str
+    career_tips: CareerAdvice
+
 
 class HealthResponse(BaseModel):
     status: str
