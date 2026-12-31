@@ -4,8 +4,9 @@ from contextlib import asynccontextmanager
 from time import perf_counter
 from uuid import uuid4
 
-from fastapi import FastAPI
-
+from fastapi import FastAPI, Request
+from fastapi.exceptions import RequestValidationError
+from fastapi.responses import JSONResponse
 from matcher.ranking.hybrid_matcher import (
     load_config,
     hybrid_match,
@@ -14,11 +15,18 @@ from matcher.ranking.text_similarity import TextSimilarityModel
 from matcher.ranking.training_corpus import load_training_documents
 from matcher.taxonomy.normalizer import build_patterns
 
+from matcher.safety.guardrails import (
+    sanitize_resume,
+    generate_offline_advice,
+)
+
 from matcher.api.schemas import (
     MatchRequest,
     MatchResponse,
     HealthResponse,
 )
+
+
 MODEL_VERSION = "hybrid-v1.1.0"
 
 
@@ -44,10 +52,33 @@ async def lifespan(app: FastAPI):
 
 app = FastAPI(
     title="Resume Matcher AI",
-    description="Explainable hybrid resume-job matching service.",
-    version="1.0.0",
+    description=(
+        "Explainable hybrid resume-job matching "
+        "with safe offline career recommendations."
+    ),
+    version="1.1.0",
     lifespan=lifespan,
 )
+@app.exception_handler(RequestValidationError)
+async def safe_validation_error(
+    request: Request,
+    exc: RequestValidationError,
+):
+    """Return validation errors without exposing raw input."""
+
+    safe_errors = []
+
+    for error in exc.errors():
+        safe_errors.append({
+            "type": error["type"],
+            "msg": "Invalid request field.",
+        })
+
+    return JSONResponse(
+        status_code=422,
+        content={"detail": safe_errors},
+    )
+
 @app.get(
     "/healthz",
     response_model=HealthResponse,
@@ -58,6 +89,8 @@ def health_check():
         status="ok",
         model_version=app.state.model_version,
     )
+
+
 @app.post(
     "/api/v1/match",
     response_model=MatchResponse,
@@ -66,6 +99,11 @@ def health_check():
 def match_candidate(payload: MatchRequest):
     started_at = perf_counter()
     request_id = f"req_{uuid4().hex}"
+
+    # Sanitize untrusted resume content.
+    safety_result = sanitize_resume(
+        payload.candidate_resume
+    )
 
     required = [
         skill.lower()
@@ -83,14 +121,20 @@ def match_candidate(payload: MatchRequest):
         *preferred,
     ])
 
+    # Calculate the deterministic matching score.
     result = hybrid_match(
-        resume_text=payload.candidate_resume,
+        resume_text=safety_result["sanitized_text"],
         job_description=job_text,
         required_skills=required,
         preferred_skills=preferred,
         candidate_years=payload.candidate_years_exp,
         required_years=0,
         text_model=app.state.text_model,
+    )
+
+    # Generate advice from the matching results only.
+    career_advice = generate_offline_advice(
+        result["missing_required"]
     )
 
     elapsed_ms = (
@@ -104,4 +148,5 @@ def match_candidate(payload: MatchRequest):
         model_version=result["model_version"],
         latency_ms=round(elapsed_ms, 3),
         request_id=request_id,
+        career_tips=career_advice,
     )
